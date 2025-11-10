@@ -1,0 +1,53 @@
+---
+title: "Lab 07 - Grading the Prof !"
+author: "Insert your name here"
+date: "Insert date here"
+output: github_document
+---
+
+## Chargement des packages
+
+```{r load-packages, message=FALSE}
+library(tidyverse)
+library(tidymodels)
+```
+
+# Exercices
+
+## Importation des données
+
+```{r data-import}
+# Votre code ici
+```
+
+## Analyse exploratoire
+
+### Exercice 1
+
+Remplacez ce texte par vos réponses aux questions.
+Ajoutez les blocs de code nécessaires.
+N'oubliez pas d'étiqueter vos blocs de code.
+
+## Régression linéaire simple
+
+### Exercice 2 - Variable numérique
+
+Remplacez ce texte par vos réponses aux questions.
+Ajoutez les blocs de code nécessaires.
+N'oubliez pas d'étiqueter vos blocs de code.
+
+### Exercice 3 - Variable catégorielle
+
+Remplacez ce texte par vos réponses aux questions.
+Ajoutez les blocs de code nécessaires.
+N'oubliez pas d'étiqueter vos blocs de code.
+
+## Régression linéaire multiple
+
+### Exercice 4
+
+Remplacez ce texte par vos réponses aux questions.
+Ajoutez les blocs de code nécessaires.
+N'oubliez pas d'étiqueter vos blocs de code.
+
+
